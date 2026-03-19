@@ -64,7 +64,9 @@ func ResetTestStorage() {
 	follows = make(map[string]*models.Follow)
 	likes = make(map[string]*models.Like)
 	comments = make(map[int]*models.Comment)
+	notifications = make(map[int]*models.Notification)
 	nextUserID = 1
 	nextPostID = 1
 	nextCommentID = 1
+	nextNotificationID = 1
 }

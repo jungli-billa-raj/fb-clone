@@ -149,10 +149,10 @@ CREATE TABLE follows (
 
 ## Tests
 
-* [ ] User can follow another user
-* [ ] Cannot follow same user twice
-* [ ] Can unfollow
-* [ ] Follow relation stored correctly
+* [x] User can follow another user
+* [x] Cannot follow same user twice
+* [x] Can unfollow
+* [x] Follow relation stored correctly
 
 ---
 
@@ -174,9 +174,9 @@ CREATE TABLE follows (
 
 ## Tests
 
-* [ ] Feed shows posts from followed users
-* [ ] Does NOT show non-followed users
-* [ ] Sorted correctly
+* [x] Feed shows posts from followed users
+* [x] Does NOT show non-followed users
+* [x] Sorted correctly
 
 ---
 
@@ -204,10 +204,10 @@ CREATE TABLE likes (
 
 ## Tests
 
-* [ ] User can like post
-* [ ] Cannot like twice
-* [ ] Can unlike
-* [ ] Like count correct
+* [x] User can like post
+* [x] Cannot like twice
+* [x] Can unlike
+* [x] Like count correct
 
 ---
 
@@ -236,10 +236,10 @@ CREATE TABLE comments (
 
 ## Tests
 
-* [ ] User can comment
-* [ ] Comment linked to post
-* [ ] Fetch comments for post
-* [ ] Ordered by time
+* [x] User can comment
+* [x] Comment linked to post
+* [x] Fetch comments for post
+* [x] Ordered by time
 
 ---
 

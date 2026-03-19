@@ -29,6 +29,8 @@ func main() {
 	http.HandleFunc("/like", handlers.LikeHandler)
 	http.HandleFunc("/unlike", handlers.UnlikeHandler)
 	http.HandleFunc("/comments", handlers.CreateCommentHandler)
+	http.HandleFunc("/notifications", handlers.GetNotificationsHandler)
+	http.HandleFunc("/notifications/read", handlers.MarkNotificationAsReadHandler)
 	http.HandleFunc("/posts/", func(w http.ResponseWriter, r *http.Request) {
 		// Handle /posts/{id}/likes
 		if strings.HasSuffix(r.URL.Path, "/likes") {

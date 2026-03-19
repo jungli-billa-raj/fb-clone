@@ -50,3 +50,17 @@ func GetPosts() ([]models.Post, error) {
 
 	return postList, nil
 }
+
+func GetPostByID(postID int) (*models.Post, error) {
+	// Validate input
+	if postID <= 0 {
+		return nil, fmt.Errorf("invalid post ID")
+	}
+
+	post, exists := posts[postID]
+	if !exists {
+		return nil, fmt.Errorf("post not found")
+	}
+
+	return post, nil
+}

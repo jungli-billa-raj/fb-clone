@@ -50,11 +50,11 @@ CREATE TABLE notifications (
 
 ## Tests
 
-* [ ] Notification created on follow
-* [ ] Notification created on like
-* [ ] User can fetch notifications
-* [ ] Notifications are user-specific
-* [ ] Sorted by latest
+* [x] Notification created on follow
+* [x] Notification created on like
+* [x] User can fetch notifications
+* [x] Notifications are user-specific
+* [x] Sorted by latest
 
 ---
 

@@ -23,6 +23,18 @@ func LikePost(userID int, req models.LikeRequest) (*models.Like, error) {
 		return nil, fmt.Errorf("failed to like post: %w", err)
 	}
 
+	// Get post to find author and create notification
+	post, err := repository.GetPostByID(req.PostID)
+	if err == nil && post.UserID != userID {
+		// Create notification for post author (only if someone else liked their post)
+		err = CreateLikeNotification(post.UserID, req.PostID)
+		if err != nil {
+			// Log error but don't fail the like operation
+			// In a real system, this might be handled differently
+			return like, fmt.Errorf("like succeeded but failed to create notification: %w", err)
+		}
+	}
+
 	return like, nil
 }
 
